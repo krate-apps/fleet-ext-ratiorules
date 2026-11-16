@@ -34,19 +34,19 @@
       "title": "Ratio Rules",
       "fields": [
         {
+          "name": "enabled",
+          "label": "Enabled",
+          "kind": "boolean",
+          "help": "Master switch for this worker."
+        },
+        {
           "name": "rulesText",
           "label": "Automation Rules (Name|match|pattern|target|on — Expert)",
           "kind": "textarea",
           "required": true,
           "advanced": true,
-          "help": "Also editable with the visual builder above. match=label_contain|tracker_contain|private|public",
+          "help": "Also editable with the visual builder below. match=label_contain|tracker_contain|private|public",
           "rows": 10
-        },
-        {
-          "name": "enabled",
-          "label": "Enabled",
-          "kind": "boolean",
-          "help": "Master switch for this worker."
         }
       ],
       "loadMethod": "ext.ratiorules.get",

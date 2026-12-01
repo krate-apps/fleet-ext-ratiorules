@@ -1,0 +1,12 @@
+{
+  "actions.apply-now.label": "Apply rules now",
+  "actions.preview.label": "Preview (dry-run)",
+  "forms.extratio-rules.description": "Override ratio groups by label/tracker — use the visual builder (or Expert).",
+  "forms.extratio-rules.fields.enabled.help": "Master switch for this worker.",
+  "forms.extratio-rules.fields.enabled.label": "Enabled",
+  "forms.extratio-rules.fields.rulesText.help": "Also editable with the visual builder below. match=label_contain|tracker_contain|private|public",
+  "forms.extratio-rules.fields.rulesText.label": "Automation Rules (Name|match|pattern|target|on — Expert)",
+  "forms.extratio-rules.title": "Ratio Rules",
+  "pages.rules.title": "Ratio Rules",
+  "panels.extratio-settings.title": "Ratio Rules"
+}

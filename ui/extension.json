@@ -1,57 +1,57 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.ratiorules",
   "pages": [
     {
       "id": "rules",
-      "title": "Ratio Rules",
+      "title": "pages.rules.title",
       "route": "/ext/org.fleet.ratiorules/rules"
     }
   ],
   "actions": [
     {
       "id": "apply-now",
-      "label": "Apply rules now",
+      "label": "actions.apply-now.label",
       "target": "global",
       "primary": true
     },
     {
       "id": "preview",
-      "label": "Preview (dry-run)",
+      "label": "actions.preview.label",
       "target": "global"
     }
   ],
   "panels": [
     {
       "id": "extratio-settings",
-      "title": "Ratio Rules",
+      "title": "panels.extratio-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "extratio-rules",
-      "title": "Ratio Rules",
+      "title": "forms.extratio-rules.title",
       "fields": [
         {
           "name": "enabled",
-          "label": "Enabled",
+          "label": "forms.extratio-rules.fields.enabled.label",
           "kind": "boolean",
-          "help": "Master switch for this worker."
+          "help": "forms.extratio-rules.fields.enabled.help"
         },
         {
           "name": "rulesText",
-          "label": "Automation Rules (Name|match|pattern|target|on — Expert)",
+          "label": "forms.extratio-rules.fields.rulesText.label",
           "kind": "textarea",
           "required": true,
           "advanced": true,
-          "help": "Also editable with the visual builder below. match=label_contain|tracker_contain|private|public",
+          "help": "forms.extratio-rules.fields.rulesText.help",
           "rows": 10
         }
       ],
       "loadMethod": "ext.ratiorules.get",
       "submitMethod": "ext.ratiorules.save",
-      "description": "Override ratio groups by label/tracker — use the visual builder (or Expert)."
+      "description": "forms.extratio-rules.description"
     }
   ]
 }
